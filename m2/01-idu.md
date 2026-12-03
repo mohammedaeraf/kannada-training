@@ -3,14 +3,14 @@
 # Lesson 1: Idu (This)
 
 **Level:** Beginner Plus
-**Duration:** 15–20 minutes
+**Duration:** 20–25 minutes
 **Learning Method:** Concept-based learning with extensive practice
 
 ---
 
 ## 🎯 1. Today's Learning Goal
 
-Today we will learn just one new Kannada word:
+Today we will learn one main Kannada word:
 
 # Idu – This
 
@@ -24,9 +24,17 @@ For example:
 - Idu door. – This is a door.
 - Idu car. – This is a car.
 
-**Remember:** In everyday spoken Kannada, we often use familiar English nouns such as phone, door, fan, car and table. That is perfectly fine.
+By the end of this lesson, you should be able to:
 
-## 2. Understand the Concept
+1. Identify objects using Idu.
+2. Make affirmative sentences.
+3. Make negative sentences.
+4. Ask Yes/No questions.
+5. Give positive and negative answers.
+
+**Remember:** In everyday spoken Kannada, we commonly use English nouns such as phone, door, fan, car and table. That is perfectly fine.
+
+## 2. Understand the Basic Concept
 
 Look at an object near you and say:
 
@@ -45,69 +53,147 @@ Look at an object near you and say:
 
 Notice that the word **Idu** remains unchanged. We simply replace the object.
 
-## 3. Guided Practice – Replace the Object
+## 3. Learn the Three Sentence Forms
 
-Read each sentence aloud three times.
+This is the most important part of today's lesson.
 
-**Example:**
+Let's use just one example: **Idu phone.**
 
-Idu phone.
+### A. Affirmative – Making a positive statement
+
+**Pattern: Idu + Object**
+
+| Kannada    | English          |
+| ---------- | ---------------- |
+| Idu phone. | This is a phone. |
+| Idu car.   | This is a car.   |
+| Idu book.  | This is a book.  |
+| Idu fan.   | This is a fan.   |
+| Idu bag.   | This is a bag.   |
+
+### B. Negative – Making a negative statement
+
+To say "This is not...", use:
+
+**Pattern: Idu + Object + alla**
+
+| Kannada         | English              |
+| --------------- | -------------------- |
+| Idu phone alla. | This is not a phone. |
+| Idu car alla.   | This is not a car.   |
+| Idu book alla.  | This is not a book.  |
+| Idu fan alla.   | This is not a fan.   |
+| Idu bag alla.   | This is not a bag.   |
+
+Notice that we simply add **alla** at the end.
+
+### C. Interrogative – Asking a Yes/No question
+
+To ask whether something is a particular object, add **-aa** to the object.
+
+**Pattern: Idu + Object-aa?**
+
+| Kannada       | English          |
+| ------------- | ---------------- |
+| Idu phone-aa? | Is this a phone? |
+| Idu car-aa?   | Is this a car?   |
+| Idu book-aa?  | Is this a book?  |
+| Idu fan-aa?   | Is this a fan?   |
+| Idu bag-aa?   | Is this a bag?   |
+
+### D. Answering Yes/No Questions
+
+| Kannada               | English                  |
+| --------------------- | ------------------------ |
+| Howdu, idu phone.     | Yes, this is a phone.    |
+| Illa, idu phone alla. | No, this is not a phone. |
+| Howdu, idu car.       | Yes, this is a car.      |
+| Illa, idu car alla.   | No, this is not a car.   |
+
+**Remember these three important words:**
+
+- Howdu = Yes
+- Illa = No
+- Alla = Is not / Not
+
+## 4. Practise All Three Forms Together
+
+Instead of memorising separate sentences, practise transforming one sentence into three forms.
+
+| Affirmative | Negative        | Yes/No Question |
+| ----------- | --------------- | --------------- |
+| Idu phone.  | Idu phone alla. | Idu phone-aa?   |
+| Idu car.    | Idu car alla.   | Idu car-aa?     |
+| Idu book.   | Idu book alla.  | Idu book-aa?    |
+| Idu fan.    | Idu fan alla.   | Idu fan-aa?     |
+| Idu bag.    | Idu bag alla.   | Idu bag-aa?     |
+
+Read each row aloud three times.
+
+Then practise answering each question with both Howdu and Illa.
+
+## 5. Guided Practice – Replace the Object
+
+Let's practise with more familiar objects.
+
+Start with:
+
+**Idu phone.**
 
 Now replace phone with:
 
-1. Car → Idu car.
-2. Bike → Idu bike.
-3. Laptop → Idu laptop.
-4. Bottle → Idu bottle.
-5. Watch → Idu watch.
+1. Car
+2. Bike
+3. Laptop
+4. Bottle
+5. Watch
+6. Chair
+7. Window
+8. Remote
+9. Key
+10. Table
 
-Now try these:
+For every object, practise:
 
-6. Idu nanna phone. – This is my phone.
-7. Idu nanna bag. – This is my bag.
-8. Idu nanna book. – This is my book.
+1. Idu \_\_\_\_\_\_.
+2. Idu \_\_\_\_\_\_ alla.
+3. Idu \_\_\_\_\_\_-aa?
 
-The main pattern remains the same. We are simply adding familiar words.
+This gives you 30 sentences from just one sentence pattern!
 
-## 4. Practice with People and Places
+## 6. Practise with Familiar Words
 
-We can also use Idu when identifying places or things.
+We can also combine Idu with words you already know from Module 1.
 
-| Kannada           | English            |
-| ----------------- | ------------------ |
-| Idu nanna mane.   | This is my house.  |
-| Idu nanna room.   | This is my room.   |
-| Idu nanna office. | This is my office. |
-| Idu nanna family. | This is my family. |
-| Idu nanna friend. | This is my friend. |
+| Kannada          | English           |
+| ---------------- | ----------------- |
+| Idu nanna phone. | This is my phone. |
+| Idu nanna bag.   | This is my bag.   |
+| Idu nanna book.  | This is my book.  |
+| Idu nanna mane.  | This is my house. |
+| Idu nanna room.  | This is my room.  |
 
-Practise saying these sentences using things and people around you.
+Now practise their negative forms:
 
-## 5. Speaking Drill – Look Around You
+- Idu nanna phone alla.
+- Idu nanna bag alla.
+- Idu nanna book alla.
 
-Look around your room or home.
+And their Yes/No questions:
 
-Try to identify at least ten objects using **Idu**.
+- Idu nanna phone-aa?
+- Idu nanna bag-aa?
+- Idu nanna book-aa?
 
-For example:
+Notice how we are reusing **Nanna (My)**, which learners already encountered in Module 1.
 
-- Idu fan.
-- Idu light.
-- Idu window.
-- Idu chair.
-- Idu TV.
+## 7. Asking "What Is This?"
 
-**Your challenge:** Don't read from the lesson. Look at an object and form the Kannada sentence yourself.
-
-## 6. A Small Extension – Asking "What is This?"
-
-We can now use the same word to ask a simple question.
+We can also ask an open-ended question:
 
 **Idu enu?**
 
 Meaning: What is this?
-
-Examples:
 
 | Question | Possible Answer |
 | -------- | --------------- |
@@ -116,119 +202,148 @@ Examples:
 | Idu enu? | Idu book.       |
 | Idu enu? | Idu bottle.     |
 
-Only one additional word is introduced here:
+Here, **Enu** means What. This is not a Yes/No question; it asks us to identify the object.
 
-**Enu = What**
+## 8. Mini Conversation
 
-You have already encountered this word in Module 1. We are now combining it with Idu.
+**Person A:** Idu phone-aa?
+Is this a phone?
 
-## 7. Mini Conversation
+**Person B:** Howdu, idu phone.
+Yes, this is a phone.
 
-**Person A:** Idu enu?
-What is this?
+**Person A:** Idu nimma phone-aa?
+Is this your phone?
 
-**Person B:** Idu phone.
-This is a phone.
+**Person B:** Illa, idu nanna phone alla.
+No, this is not my phone.
 
-**Person A:** Idu yaavudu?
-Which one is this?
+**Person A:** Haagaadre, idu yaar phone?
+Then, whose phone is this?
 
-**Person B:** Idu nanna phone.
-This is my phone.
+*The final question is an optional preview. Our main focus remains Idu and its three sentence forms.*
 
-*Note: The last question introduces another question word, yaavudu (which one), as an optional preview. Our main focus remains Idu.*
+## 9. Translation Practice
 
-## 8. Translation Practice
+Translate these sentences into Kannada using English letters.
 
-Translate the following sentences into Kannada using English letters.
+**A. Affirmative**
 
 1. This is a phone.
 2. This is a car.
 3. This is a book.
 4. This is my bag.
 5. This is my house.
-6. What is this?
-7. This is a fan.
-8. This is my room.
-9. What is this? (Pointing to a bottle)
-10. This is my friend.
 
-\<details>
-\<summary>Show Answer Key\</summary>
+**B. Negative**
+
+6. This is not a phone.
+7. This is not a car.
+8. This is not my book.
+9. This is not a fan.
+10. This is not my bag.
+
+**C. Yes/No Questions**
+
+11. Is this a phone?
+12. Is this a car?
+13. Is this your book?
+14. Is this a fan?
+15. Is this your bag?
+
+**D. Answer the Questions**
+
+16. Is this a phone? – Yes, this is a phone.
+17. Is this a car? – No, this is not a car.
+18. Is this your book? – Yes, this is my book.
+19. Is this your bag? – No, this is not my bag.
+20. What is this? – This is a key.
+
+\<details> \<summary>Show Answer Key\</summary>
 
 1. Idu phone.
 2. Idu car.
 3. Idu book.
 4. Idu nanna bag.
 5. Idu nanna mane.
-6. Idu enu?
-7. Idu fan.
-8. Idu nanna room.
-9. Idu enu?
-10. Idu nanna friend.
+6. Idu phone alla.
+7. Idu car alla.
+8. Idu nanna book alla.
+9. Idu fan alla.
+10. Idu nanna bag alla.
+11. Idu phone-aa?
+12. Idu car-aa?
+13. Idu nimma book-aa?
+14. Idu fan-aa?
+15. Idu nimma bag-aa?
+16. Howdu, idu phone.
+17. Illa, idu car alla.
+18. Howdu, idu nanna book.
+19. Illa, idu nanna bag alla.
+20. Idu enu? – Idu key.
 
 \</details>
 
-## 9. Quick Self-Test
+## 10. Speaking Challenge
 
-Fill in the blanks with the correct Kannada word.
+Practise with a family member.
 
-1. \_\_\_\_\_ phone. (This is a phone.)
-2. \_\_\_\_\_ car. (This is a car.)
-3. \_\_\_\_\_ enu? (What is this?)
-4. Idu \_\_\_\_\_ book. (This is my book.)
-5. \_\_\_\_\_ nanna mane. (This is my house.)
+**Person A:** Point at an object and ask a question.
 
-\<details> \<summary>Show Answers\</summary>
-
-1. Idu
-2. Idu
-3. Idu
-4. nanna
-5. Idu
-
-\</details>
-
-## 🏠 10. Homework – Five-Minute Speaking Challenge
-
-For the next five minutes:
-
-1. Walk around your house.
-2. Point at different objects.
-3. Say a sentence using Idu.
-4. Try to identify at least 15 objects without looking at this lesson.
+**Person B:** Answer Yes or No.
 
 For example:
 
-Idu door.
-Idu fan.
-Idu table.
-Idu phone.
+A: Idu phone-aa?
 
-Ask a family member to point at objects and challenge you to identify them in Kannada.
+B: Howdu, idu phone.
+
+A: Idu nanna phone-aa?
+
+B: Illa, idu nimma phone alla.
+
+Now switch roles.
+
+Try to complete at least 10 such exchanges using different objects.
+
+## 🏠 Homework – Five-Minute Practice
+
+Look around your house and select five objects.
+
+For each object, independently form:
+
+1. An affirmative sentence.
+2. A negative sentence.
+3. A Yes/No question.
+
+You should be able to produce 15 sentences without looking at the lesson.
 
 ---
 
 ## ⭐ Today's Takeaway
 
-Today you learned one important word:
+Today you learned:
 
-**IDU = THIS**
+| Concept      | Kannada |
+| ------------ | ------- |
+| This         | Idu     |
+| Yes          | Howdu   |
+| No           | Illa    |
+| Is not / Not | Alla    |
 
-You also practised:
+And three sentence patterns:
 
-- Identifying objects.
-- Identifying people and places.
-- Saying "This is my..."
-- Asking "What is this?"
+- **Positive:** Idu phone.
+- **Negative:** Idu phone alla.
+- **Question:** Idu phone-aa?
 
-**Do not rush to the next lesson. Practise until you can use Idu naturally without thinking.**
+The objective is not to memorise 15 sentences. It is to understand one pattern well enough to create hundreds of sentences independently.
 
 ### Next Lesson – Module 2, Lesson 2
 
 **Adu (That)**
 
-We will learn how to identify things that are farther away and practise the difference between Idu and Adu.
+We will learn how to identify objects that are farther away. We will also compare Idu and Adu and practise their positive, negative and Yes/No question forms.
 
 ---
 
