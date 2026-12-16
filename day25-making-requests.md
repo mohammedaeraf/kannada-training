@@ -12,30 +12,30 @@ Learn how to make polite requests in Kannada using simple, practical sentences.
 | Kannada | Pronunciation | Meaning |
 |---|---|---|
 | ದಯವಿಟ್ಟು | Dayavittu | Please |
-| ಕೊಡಿ | Kodi | Give |
-| ತೆಗೆದುಕೊಳ್ಳಿ | Tegedukolli | Please take |
-| ತಂದುಕೊಡಿ | Tandukodi | Please bring |
-| ಮಾಡಿ | Maadi | Please do |
-| ಕಾಯಿರಿ | Kaayiri | Please wait |
-| ಕುಳಿತುಕೊಳ್ಳಿ | Kulithukolli | Please sit |
-| ಬನ್ನಿ | Banni | Please come |
-| ಹೋಗಿ | Hogi | Please go |
-| ಹೇಳಿ | Heli | Please tell |
+| ಕೊಡಿ | Kodi | give |
+| ತೆಗೆದುಕೊಳ್ಳಿ | Tegedukolli | take |
+| ತಂದುಕೊಡಿ | Tandukodi | bring |
+| ಮಾಡಿ | Maadi | do |
+| ಕಾಯಿರಿ | Kaayiri | wait |
+| ಕುಳಿತುಕೊಳ್ಳಿ | Kulithukolli | sit |
+| ಬನ್ನಿ | Banni | come |
+| ಹೋಗಿ | Hogi | go |
+| ಹೇಳಿ | Heli | tell |
 
 ### 2. Useful Sentences
 
 | Kannada | Pronunciation | Meaning |
 |---|---|---|
 | ದಯವಿಟ್ಟು ನೀರು ಕೊಡಿ | Dayavittu neeru kodi | Please give me water |
-| ಒಂದು ಕಾಫಿ ಕೊಡಿ | Ondu coffee kodi | Please give me a coffee |
-| ಇದನ್ನು ತಂದುಕೊಡಿ | Idannu tandukodi | Please bring this |
-| ಬಾಗಿಲು ಮುಚ್ಚಿ | Bagilu muchchi | Please close the door |
-| ಫ್ಯಾನ್ ಹಾಕಿ | Fan haaki | Please switch on the fan |
-| ಸ್ವಲ್ಪ ಕಾಯಿರಿ | Swalpa kaayiri | Please wait a little |
-| ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ | Illi kulithukolli | Please sit here |
-| ಒಳಗೆ ಬನ್ನಿ | Olage banni | Please come inside |
-| ನನಗೆ ತಿಳಿಸಿ | Nanage tilisi | Please inform me |
-| ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ | Nidhaanavaagi maatadi | Please speak slowly |
+| ಒಂದು ಕಾಫಿ ಕೊಡಿ | Ondu coffee kodi | Give me a coffee |
+| ಇದನ್ನು ತಂದುಕೊಡಿ | Idannu tandukodi | Bring this |
+| ಬಾಗಿಲು ಮುಚ್ಚಿ | Bagilu muchchi | Close the door |
+| ಫ್ಯಾನ್ ಹಾಕಿ | Fan haaki | Switch on the fan |
+| ಸ್ವಲ್ಪ ಕಾಯಿರಿ | Swalpa kaayiri | Wait a little |
+| ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ | Illi kulithukolli | Sit here |
+| ಒಳಗೆ ಬನ್ನಿ | Olage banni | Come inside |
+| ನನಗೆ ತಿಳಿಸಿ | Nanage tilisi | Inform me |
+| ನಿಧಾನವಾಗಿ ಮಾತನಾಡಿ | Nidhaanavaagi maatadi | Speak slowly |
 
 ### 3. Useful Sentence Patterns
 
@@ -100,10 +100,10 @@ Translate into Kannada (English letters only):
 <summary>Show Answer Key</summary>
 
 1. Please give me water.
-2. Please wait a little.
-3. Please come inside.
-4. Please speak slowly.
-5. Please sit here.
+2. Wait a little.
+3. Come inside.
+4. Speak slowly.
+5. Sit here.
 6. Dayavittu bagilu muchchi.
 7. Dayavittu coffee tandukodi.
 8. Olage barabahuda?
