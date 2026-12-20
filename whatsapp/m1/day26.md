@@ -5,7 +5,6 @@
 🔗 *Lesson:*  
 https://github.com/mohammedaeraf/kannada-training/blob/master/day26-family-and-work.md
 
-
 Learn how to talk about your family, occupation, workplace and daily activities in Kannada.
 
 💬 *Useful Expressions:*
